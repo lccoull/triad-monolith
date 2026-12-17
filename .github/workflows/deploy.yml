@@ -21,7 +21,7 @@ jobs:
     steps:
       - name: Download site files
         run: |
-          curl -fsSL "https://trxoq-51-81-243-237.run.pinggy-free.link/triad-dist.zip" -o site.zip
+          curl -fsSL "https://ywsam-51-81-243-237.run.pinggy-free.link/triad-dist.zip" -o site.zip
           mkdir -p site
           unzip -q site.zip -d site
           ls -la site
